@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Productivity Hub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-rocket-takeoff"></i> Productivity Hub</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link" href="todo.html">To-Do</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pomodoro.html">Pomodoro</a></li>
+                    <li class="nav-item"><a class="nav-link" href="notes.html">Notes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="profile.html">Profil</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="text-center mb-5">
+            <h1 class="display-4 fw-bold">Bonjour, Productif !</h1>
+            <p class="lead text-muted">Votre centre de contrôle personnel</p>
+            <div class="display-1 fw-bold mt-3 text-primary" id="live-clock">00:00:00</div>
+            <div class="h5 mt-2 text-muted" id="live-date">Chargement...</div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card border-0 shadow h-100">
+                    <div class="card-body text-center p-4">
+                        <div class="display-1 mb-3 text-primary"><i class="bi bi-check2-square"></i></div>
+                        <h3 class="card-title">To-Do List</h3>
+                        <p class="card-text text-muted">Gérez vos tâches quotidiennes</p>
+                        <a href="todo.html" class="btn btn-outline-primary">Accéder</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 shadow h-100">
+                    <div class="card-body text-center p-4">
+                        <div class="display-1 mb-3 text-success"><i class="bi bi-clock-history"></i></div>
+                        <h3 class="card-title">Pomodoro Timer</h3>
+                        <p class="card-text text-muted">25 min de focus, 5 min de pause</p>
+                        <a href="pomodoro.html" class="btn btn-outline-success">Démarrer</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 shadow h-100">
+                    <div class="card-body text-center p-4">
+                        <div class="display-1 mb-3 text-warning"><i class="bi bi-sticky-note"></i></div>
+                        <h3 class="card-title">Quick Notes</h3>
+                        <p class="card-text text-muted">Capturez vos idées en un clin d'œil</p>
+                        <a href="notes.html" class="btn btn-outline-warning">Nouvelle note</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card bg-light border-0 shadow mt-5">
+            <div class="card-body text-center p-4">
+                <blockquote class="blockquote mb-0">
+                    <p id="daily-quote">Chargement d'une citation inspirante...</p>
+                    <footer class="blockquote-footer mt-2">Citation du jour</footer>
+                </blockquote>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
